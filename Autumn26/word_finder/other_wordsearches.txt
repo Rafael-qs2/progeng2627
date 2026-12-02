@@ -1,0 +1,55 @@
+TO COPY
+grid:
+        "gbsfilamenth",
+        "dugutiujmqaa",
+        "xlaqigajoplw",
+        "pbkclhalogen",
+        "afsgwtjbdldl",
+        "plkjmuisbjik",
+        "scircuitcosf",
+        "ertyuiokjnog",
+        "incandescent"
+
+words:
+"filament", "bulb", "tungsten", "light", "emission", "circuit", "incandescent", "edison", "halogen", "power"
+
+solution:
+        "#b#filament#",
+        "#u###i######",
+        "#l###g######",
+        "#b###halogen",
+        "#####t####d#",
+        "##########i#",
+        "#circuit##s#",
+        "##########o#",
+        "incandescent"
+
+expected_not_found:
+"tungsten", "emission", "power"
+
+not_found:
+"tungsten", "emission", "edison", "power"
+
+original:
+
+grid:
+        "xappleg",
+        "dzeazkg",
+        "zwazzbx",
+        "dxnqzoy",
+        "qyueytp",
+        "pythtyg"
+
+words:
+"peanut", "bot", "mango", "apple", "cinnamon"
+
+solution:
+        "#apple#",
+        "##e####",
+        "##a##b#",
+        "##n##o#",
+        "##u##t#",
+        "##t####"
+
+not_found:
+"mango", "cinnamon"
